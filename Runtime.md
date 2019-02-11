@@ -1,4 +1,4 @@
-# Running wanderbot
+# Runtime
 Start the simulator
 ```
 roslaunch turtlebot_gazebo turtlebot_world.launch
